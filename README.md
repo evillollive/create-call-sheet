@@ -167,30 +167,6 @@ python3 -m pytest tests/ -v
 
 CI runs the same tests on Python 3.10 and 3.12. The release workflow creates semantic-version tags, publishes GitHub Releases, stamps `web/version.js`, and deploys `web/` to GitHub Pages on pushes to `main`.
 
-## Search phrases
-
-If you are trying to find this again, search for:
-
-- call sheet generator
-- production call sheet template
-- film call sheet spreadsheet
-- video shoot call sheet
-- AI call sheet assistant
-- no-code call sheet maker
-- browser call sheet xlsx
-- Copilot skill for producers
-
-## Share it
-
-If this saves you a spreadsheet rebuild, share the hosted browser app or the repo:
-
-```text
-Build a production call sheet in minutes. No account, no backend, exports a polished .xlsx:
-https://github.com/evillollive/create-call-sheet
-```
-
-See [`docs/SHARING.md`](docs/SHARING.md) for launch copy, demo script, suggested repo topics, and follow-up ideas.
-
 ## License
 
-See [LICENSE](LICENSE).
+AGPL-3.0. See [LICENSE](LICENSE).
